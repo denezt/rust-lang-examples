@@ -25,7 +25,8 @@ fn main() {
 	    sign_in_count: user1.sign_in_count,
 	};	
 
-	println!("User 2 email : {} {}",user1.email,user1.username);
+	println!("User 1 email : {} {}", user1.email, user1.username);
+	println!("User 2 email : {} {}", user2.email, user2.username);
 }
 
 

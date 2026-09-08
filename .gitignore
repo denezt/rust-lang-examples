@@ -1,4 +1,7 @@
 # Local Cargo Files
-example1/number_game
-example2/numberic_ops
+**/number_game/**
+**/numeric_ops/**
 
+**/main
+# Compile Version
+version
